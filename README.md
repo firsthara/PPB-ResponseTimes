@@ -72,6 +72,11 @@ This pattern (response time increases, workload does not) begins after the Georg
 | `Raw Data/Staffing/` | Redacted PPB personnel records (police actions and EEO report), 2015 to 2026 |
 | `Raw Data/FillDates-Month.csv` | Month list used to fill gaps in the monthly series |
 | `Research/` | Reports on PPB staffing and recruitment used as background |
+| `public-statements/` | A collection of public statements regarding response times, from officials, police leaders, and the police union. It has its own README, methodology, and changelog. |
+
+### Public statements collection
+
+The `public-statements/` directory is a collection of public statements regarding response times: what officials, police leaders, and the police union have said about the causes of slow response and the changes they propose or predict. It is a separate research corpus from the call-data analysis above. It records what was said and does not assess whether the statements are true. See `public-statements/README.md` for its contents and method.
 
 ## Reproducing
 
