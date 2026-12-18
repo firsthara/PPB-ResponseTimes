@@ -185,10 +185,6 @@ Organized by mechanism. Each item says who gives the reasoning and whether it is
 ## G. Discrepancies to note (statement-level, not data-level)
 
 1. **Causes Day gives in different settings.** Staffing is the main cause in most staffing-focused statements (A5, A7, D2c). Call mix, mental health calls, and tactics are the main causes in the July 2026 OPB interview and the Dec 15, 2026 council testimony.
-2. **Day's "doubled since 1990" (Dec 15, 2026) vs. the city report's own description.** The city report (June 15, 2026) describes an increase from low to high across FY15-16 to FY24-25. The two framings use different starting points. Both are recorded; neither is evaluated.
-3. **Mayor Wilson's five-minute claim (E4) vs. PPB and city statements.** Not reconciled; recorded as a claim.
-4. **O'Dea's end date.** Request says Mar 27, 2016; WWeek says June 27, 2016.
-5. **Day's tenure.** KATU says he became interim on Oct 11 (year not given in snippet); PPB biographies say sworn in as Chief Oct 11, 2023; City Cast says chief since 2023.
 
 ---
 
@@ -228,18 +224,3 @@ Organized by mechanism. Each item says who gives the reasoning and whether it is
   - Not addressed in slides: diversion, dispatch policy, cancelled calls, precinct capacity, waiting for resources. Life-safety incidents appear only in the slide 7 case study.
   - Day's KATU statement that response times "roughly doubled since 1990" does not appear in the slide text.
 - **Statements from the same meeting (secondary, KATU):** Zimmerman's statement on Day's "deliberate and proactive decisions," and Schmautz's statement (paraphrase: officers continue to adapt to increasingly violent circumstances despite a historic staffing and funding crisis).
-
-## J. Gaps and next steps (no data analysis)
-
-- Obtain the 2026-454 presentation PDF from the agenda link or the Clerk (highest priority; it is the primary text for this meeting).
-- Obtain the Dec 15 closed captions and minutes once posted on efiles; check the YouTube video for speaker names and exact wording.
-- Also useful: the June 2026 police staffing report (resolution 2026-042, due April 30, 2026, reported on June 15, 2026), which has sections titled "Calls for service and response times" and "Priority response times."
-
-## K. Gaps and next steps (earlier list, retained)
-
-- Pull council recording and minutes for Dec 15, 2026 (A1, B1, E1).
-- Verify Turner's summer 2020 statement (D4c).
-- Search PPB archive and Oregonian for 2016–2019 chief statements.
-- Retrieve Outlaw's 2018 annual report text and search it for reasoning about response times.
-- Retrieve the June 15, 2026 city report and the Call Allocation Working Group recommendations (April 2026).
-- Confirm dates for Lovell's "impact will take years" interview (C2h) and the Lars Larson interview (A7).
