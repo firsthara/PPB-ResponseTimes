@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 630" font-family="Arial,sans-serif" font-size="12">
+<rect width="1180" height="630" fill="white"/>
+<text x="20" y="28" font-size="16" font-weight="bold">Reasoning and proposed remedies over time (undated rows at right)</text>
+<line x1="170.0" y1="50" x2="170.0" y2="520" stroke="#e5e7eb"/>
+<text x="170.0" y="44" text-anchor="middle" fill="#374151">2018</text>
+<line x1="287.5" y1="50" x2="287.5" y2="520" stroke="#e5e7eb"/>
+<text x="287.5" y="44" text-anchor="middle" fill="#374151">2019</text>
+<line x1="405.0" y1="50" x2="405.0" y2="520" stroke="#e5e7eb"/>
+<text x="405.0" y="44" text-anchor="middle" fill="#374151">2020</text>
+<line x1="522.5" y1="50" x2="522.5" y2="520" stroke="#e5e7eb"/>
+<text x="522.5" y="44" text-anchor="middle" fill="#374151">2021</text>
+<line x1="640.0" y1="50" x2="640.0" y2="520" stroke="#e5e7eb"/>
+<text x="640.0" y="44" text-anchor="middle" fill="#374151">2022</text>
+<line x1="757.5" y1="50" x2="757.5" y2="520" stroke="#e5e7eb"/>
+<text x="757.5" y="44" text-anchor="middle" fill="#374151">2023</text>
+<line x1="875.0" y1="50" x2="875.0" y2="520" stroke="#e5e7eb"/>
+<text x="875.0" y="44" text-anchor="middle" fill="#374151">2024</text>
+<line x1="992.5" y1="50" x2="992.5" y2="520" stroke="#e5e7eb"/>
+<text x="992.5" y="44" text-anchor="middle" fill="#374151">2025</text>
+<line x1="1110.0" y1="50" x2="1110.0" y2="520" stroke="#e5e7eb"/>
+<text x="1110.0" y="44" text-anchor="middle" fill="#374151">2026</text>
+<text x="10" y="87.0" fill="#111827">Staffing</text>
+<line x1="170" y1="83.0" x2="1110" y2="83.0" stroke="#f3f4f6"/>
+<text x="10" y="133.0" fill="#111827">Funding</text>
+<line x1="170" y1="129.0" x2="1110" y2="129.0" stroke="#f3f4f6"/>
+<text x="10" y="179.0" fill="#111827">Demand</text>
+<line x1="170" y1="175.0" x2="1110" y2="175.0" stroke="#f3f4f6"/>
+<text x="10" y="225.0" fill="#111827">Prioritization</text>
+<line x1="170" y1="221.0" x2="1110" y2="221.0" stroke="#f3f4f6"/>
+<text x="10" y="271.0" fill="#111827">Diversion</text>
+<line x1="170" y1="267.0" x2="1110" y2="267.0" stroke="#f3f4f6"/>
+<text x="10" y="317.0" fill="#111827">Tactics</text>
+<line x1="170" y1="313.0" x2="1110" y2="313.0" stroke="#f3f4f6"/>
+<text x="10" y="363.0" fill="#111827">Technology</text>
+<line x1="170" y1="359.0" x2="1110" y2="359.0" stroke="#f3f4f6"/>
+<text x="10" y="409.0" fill="#111827">Incident</text>
+<line x1="170" y1="405.0" x2="1110" y2="405.0" stroke="#f3f4f6"/>
+<text x="10" y="455.0" fill="#111827">Geography</text>
+<line x1="170" y1="451.0" x2="1110" y2="451.0" stroke="#f3f4f6"/>
+<text x="10" y="501.0" fill="#111827">Narrative</text>
+<line x1="170" y1="497.0" x2="1110" y2="497.0" stroke="#f3f4f6"/>
+<circle cx="1101.0" cy="313.0" r="6" fill="#9ca3af" stroke="white"><title>A1-1 | Chief Bob Day | 2026-12-15 | Officers spend more time on de-escalation; priority response times roughly doubled since 1990</title></circle>
+<circle cx="1101.0" cy="83.0" r="6" fill="#9ca3af" stroke="white"><title>A1-2 | Chief Bob Day | 2026-12-15 | Officers wait for additional resources before responding</title></circle>
+<circle cx="1101.0" cy="221.0" r="6" fill="#9ca3af" stroke="white"><title>A1-3 | Chief Bob Day | 2026-12-15 | Bureau is choosing how to allocate resources; acknowledged impact on people waiting</title></circle>
+<circle cx="983.5" cy="175.0" r="6" fill="#9ca3af" stroke="white"><title>A1-council | Chief Bob Day | 2025 (item 2025-102; exact meeting date not in snippet) | Allocation of personnel time across call types</title></circle>
+<circle cx="1101.0" cy="175.0" r="6" fill="#9ca3af" stroke="white"><title>A2-1 | Chief Bob Day | 2026-07-13 | Shootings about 400 in 2019 vs about 575 last year</title></circle>
+<circle cx="1101.0" cy="405.0" r="6" fill="#16a34a" stroke="white"><title>A2-2 | Chief Bob Day | 2026-07-13 | Mental health and addiction calls take longer</title></circle>
+<circle cx="1110.0" cy="175.0" r="6" fill="#9ca3af" stroke="white"><title>A2-3 | Chief Bob Day | 2026-07-13 | More officers now sent to individual calls</title></circle>
+<circle cx="1101.0" cy="451.0" r="6" fill="#9ca3af" stroke="white"><title>A2-4 | Chief Bob Day | 2026-07-13 | Portland size, river and bridges, and precinct footprints affect response</title></circle>
+<circle cx="1101.0" cy="129.0" r="6" fill="#2563eb" stroke="white"><title>A3-1 | Chief Bob Day | 2026-04-23 | Budget cuts could cause detrimental impacts and slower 911 response; cuts reduce capacity</title></circle>
+<circle cx="1110.0" cy="221.0" r="6" fill="#2563eb" stroke="white"><title>A3-2 | Chief Bob Day | 2026-04-23 | Lower-priority calls will go unanswered for an extended period</title></circle>
+<circle cx="1110.0" cy="129.0" r="6" fill="#2563eb" stroke="white"><title>A4-1 | Chief Bob Day | 2026-04 (approx) | Reducing PS3 support specialists would increase response times</title></circle>
+<circle cx="1110.0" cy="83.0" r="6" fill="#2563eb" stroke="white"><title>A5-1 | Chief Bob Day | 2026-06-27 (approx) | Bureau failing in many areas; report framing ties this to lack of staff</title></circle>
+<circle cx="1119.0" cy="83.0" r="6" fill="#2563eb" stroke="white"><title>A6-1 | Chief Bob Day | 2026-07-14 (approx) | Staffing account of 30 to 40 minute delay; bureau stretched</title></circle>
+<circle cx="1110.0" cy="405.0" r="6" fill="#9ca3af" stroke="white"><title>A6-2 | Chief Bob Day | 2026-07-14 (approx) | Delay tied to a barricaded suspect</title></circle>
+<circle cx="1101.0" cy="83.0" r="6" fill="#2563eb" stroke="white"><title>A8-1 | Chief Bob Day | 2026-09-04 | Episode framing covers need for more officers</title></circle>
+<circle cx="1101.0" cy="497.0" r="6" fill="#9333ea" stroke="white"><title>A8-2 | Chief Bob Day | 2026-09-04 | Repairing community trust; response to blue flu accusation</title></circle>
+<circle cx="748.5" cy="221.0" r="6" fill="#dc2626" stroke="white"><title>A9-1 | Chief Bob Day | Unknown (likely 2023) | Will review with BOEC how officers are dispatched</title></circle>
+<circle cx="748.5" cy="83.0" r="6" fill="#2563eb" stroke="white"><title>A9-2 | Chief Bob Day | Unknown (likely 2023) | Hopes to fill vacancies</title></circle>
+<circle cx="1119.0" cy="175.0" r="6" fill="#16a34a" stroke="white"><title>A10-1 | Chief Bob Day | 2026 (undated) | Decreasing patrol call load could free officer time and lower response times</title></circle>
+<circle cx="1110.0" cy="83.0" r="6" fill="#ea580c" stroke="white"><title>A10-2 | Chief Bob Day | 2026 (undated) | Training stages could help staffing and response</title></circle>
+<circle cx="1119.0" cy="405.0" r="6" fill="#9ca3af" stroke="white"><title>B1-1 | Aaron Schmautz (PPA) | 2026-12-15 | Officers adapt to increasingly violent circumstances; force used on less than 0.2% of calls</title></circle>
+<circle cx="1119.0" cy="83.0" r="6" fill="#2563eb" stroke="white"><title>B1-2 | Aaron Schmautz (PPA) | 2026-12-15 | Officers work through an extended and historic staffing and funding crisis (speaker boundary unclear in snippet)</title></circle>
+<circle cx="513.5" cy="175.0" r="6" fill="#9ca3af" stroke="white"><title>B2-1 | Aaron Schmautz (PPA) | 2021-12-14 | Officers start shifts with 30 to 50 unanswered calls holding</title></circle>
+<circle cx="992.5" cy="175.0" r="6" fill="#9ca3af" stroke="white"><title>B3-1 | Aaron Schmautz (PPA) | Unknown (likely 2025) | Heavy daily backlog of emergency calls at shift start</title></circle>
+<circle cx="983.5" cy="83.0" r="6" fill="#ea580c" stroke="white"><title>B3-2 | Aaron Schmautz (PPA) | Unknown (likely 2025) | Four-month academy wait</title></circle>
+<circle cx="992.5" cy="83.0" r="6" fill="#2563eb" stroke="white"><title>B5-1 | Aaron Schmautz (PPA) | Unknown (likely 2025-2026) | Police understaffed while policing the whole city</title></circle>
+<circle cx="161.0" cy="221.0" r="6" fill="#9ca3af" stroke="white"><title>C1a-1 | Chief Danielle Outlaw | 2018-08-01 (approx) | Life and safety calls kept first during ICE protest response</title></circle>
+<circle cx="161.0" cy="405.0" r="6" fill="#9ca3af" stroke="white"><title>C1a-2 | Chief Danielle Outlaw | 2018-08-01 (approx) | Told officers to respond to all 911 calls around the ICE protest</title></circle>
+<circle cx="161.0" cy="83.0" r="6" fill="#ea580c" stroke="white"><title>C1c-1 | Chief Danielle Outlaw | 2018-01 (approx; WWeek 2019-04-10) | Reserve officers removed from official duties in January 2018 to free sworn officers</title></circle>
+<circle cx="396.0" cy="405.0" r="6" fill="#9ca3af" stroke="white"><title>C2a-1 | Chief Chuck Lovell | 2020-08-05 | Nightly violence affects response times</title></circle>
+<circle cx="396.0" cy="451.0" r="6" fill="#9ca3af" stroke="white"><title>C2a-2 | Chief Chuck Lovell | 2020-08-05 | Precinct officers answering 911 cover large areas</title></circle>
+<circle cx="513.5" cy="405.0" r="6" fill="#9ca3af" stroke="white"><title>C2b-1 | Chief Chuck Lovell | 2021-01-23 | Isolated incidents with no police response during nightly violence</title></circle>
+<circle cx="513.5" cy="221.0" r="6" fill="#9ca3af" stroke="white"><title>C2b-2 | Chief Chuck Lovell | 2021-01-23 | Low-priority calls cancelled; existing policy requires explaining cancellation to caller</title></circle>
+<circle cx="396.0" cy="83.0" r="6" fill="#2563eb" stroke="white"><title>C2c-1 | Chief Chuck Lovell | 2020-12 (memo date approx) | Slow responses attributed to staffing</title></circle>
+<circle cx="405.0" cy="405.0" r="6" fill="#9ca3af" stroke="white"><title>C2c-2 | Chief Chuck Lovell | 2020-12 (memo date approx) | Slow responses attributed to protests</title></circle>
+<circle cx="631.0" cy="83.0" r="6" fill="#2563eb" stroke="white"><title>C2d-1 | Chief Chuck Lovell | 2022-05-04 | Weekend call times hard when officers are only ones and twos</title></circle>
+<circle cx="631.0" cy="175.0" r="6" fill="#9ca3af" stroke="white"><title>C2d-2 | Chief Chuck Lovell | 2022-05-04 | One call can take many resources on some weeknights</title></circle>
+<circle cx="748.5" cy="175.0" r="6" fill="#9ca3af" stroke="white"><title>C2f-1 | Chief Chuck Lovell | 2023-04 (approx) | Shootings and complex calls tie up officers so other calls stack up</title></circle>
+<circle cx="748.5" cy="497.0" r="6" fill="#9333ea" stroke="white"><title>C2g-1 | Chief Chuck Lovell | 2023-05-04 | Officers should stop blaming prosecutors; explaining delays is appropriate</title></circle>
+<circle cx="522.5" cy="175.0" r="6" fill="#9ca3af" stroke="white"><title>D1a-1 | PPB (news release) | 2021-01-23 | High-priority response peaked in August 2020 and fell monthly after</title></circle>
+<circle cx="513.5" cy="313.0" r="6" fill="#ea580c" stroke="white"><title>D1a-2 | PPB (news release) | 2021-01-23 | Officers assigned to peak priority-call hours using call data</title></circle>
+<circle cx="1001.5" cy="175.0" r="6" fill="#9ca3af" stroke="white"><title>D1b-1 | PPB (Fourth of July release) | 2025-07 (approx) | Officers stretched across several high-priority incidents</title></circle>
+<circle cx="1001.5" cy="83.0" r="6" fill="#ea580c" stroke="white"><title>D1b-2 | PPB (Fourth of July release) | 2025-07 (approx) | Specialized units and mutual aid called in</title></circle>
+<circle cx="631.0" cy="221.0" r="6" fill="#ea580c" stroke="white"><title>D1c-1 | PPB spokesperson | 2022-04 to 2022-05 (approx) | Lower-priority calls unanswered; three precincts put on life-safety calls only for parts of the night</title></circle>
+<circle cx="1101.0" cy="83.0" r="6" fill="#2563eb" stroke="white"><title>D1d-1 | PPB (news release) | 2026-08-06 | Total sworn count is not the number of officers available for 911</title></circle>
+<circle cx="405.0" cy="83.0" r="6" fill="#2563eb" stroke="white"><title>D2a-1 | Sgt Kevin Allen (PPB spokesman) | 2020-12-17 | Staffing shortages have left bureau stretched thin</title></circle>
+<circle cx="414.0" cy="83.0" r="6" fill="#ea580c" stroke="white"><title>D2a-2 | Sgt Kevin Allen (PPB spokesman) | 2020-12-17 | Training delays</title></circle>
+<circle cx="414.0" cy="405.0" r="6" fill="#9ca3af" stroke="white"><title>D2a-3 | Sgt Kevin Allen (PPB spokesman) | 2020-12-17 | Protest deployments</title></circle>
+<circle cx="1119.0" cy="221.0" r="6" fill="#9ca3af" stroke="white"><title>D2b-1 | Sgt Kevin Allen (PPB spokesman) | 2026-06 (approx) | Focusing resources on a problem can slow call response; bureau accepts that trade-off</title></circle>
+<circle cx="1110.0" cy="83.0" r="6" fill="#2563eb" stroke="white"><title>D2c-1 | Deputy Chief Brian Hughes | 2026-07-14 | Not enough officers for the demand for police services</title></circle>
+<circle cx="1101.0" cy="221.0" r="6" fill="#9ca3af" stroke="white"><title>D2c-2 | Deputy Chief Brian Hughes | 2026-07-14 | Calls triaged as they come in</title></circle>
+<circle cx="757.5" cy="83.0" r="6" fill="#2563eb" stroke="white"><title>D2d-1 | PPB spokesperson | Unknown (2023-2024 era) | About 250 officers lost over two years</title></circle>
+<circle cx="396.0" cy="221.0" r="6" fill="#9ca3af" stroke="white"><title>D2f-1 | Tina Jones (PPB spokeswoman) | 2020 (approx) | Less-serious calls stack up behind priority calls</title></circle>
+<circle cx="513.5" cy="267.0" r="6" fill="#16a34a" stroke="white"><title>D3a-1 | Bob Cozzie (BOEC director) | 2021-09-13 | Time to consider routing non-emergency calls elsewhere</title></circle>
+<circle cx="757.5" cy="175.0" r="6" fill="#9ca3af" stroke="white"><title>D3b-1 | Bob Cozzie (BOEC director) | 2023-10-04 | Longer waits attributed to call volume</title></circle>
+<circle cx="748.5" cy="359.0" r="6" fill="#9333ea" stroke="white"><title>D3b-2 | Bob Cozzie (BOEC director) | 2023-10-04 | New triage technology for medical calls</title></circle>
+<circle cx="766.5" cy="83.0" r="6" fill="#2563eb" stroke="white"><title>D3b-3 | Bob Cozzie (BOEC director) | 2023-10-04 | Staffing cited as a cause of longer waits</title></circle>
+<circle cx="522.5" cy="221.0" r="6" fill="#9ca3af" stroke="white"><title>D3c-1 | Patrick Jones (BOEC) | 2021-01-23 (memo Aug 2020) | Sergeants canceled low-priority calls without contacting callers</title></circle>
+<circle cx="531.5" cy="175.0" r="6" fill="#9ca3af" stroke="white"><title>D3c-2 | Patrick Jones (BOEC) | 2021-01-23 (memo Aug 2020) | BOEC described as far too busy to make the calls</title></circle>
+<circle cx="278.5" cy="83.0" r="6" fill="#2563eb" stroke="white"><title>D4a-1 | Daryl Turner (PPA president) | 2019-04-08 | PPB understaffed</title></circle>
+<circle cx="278.5" cy="497.0" r="6" fill="#9ca3af" stroke="white"><title>D4a-2 | Daryl Turner (PPA president) | 2019-04-08 | Blames intense anti-police sentiment</title></circle>
+<circle cx="396.0" cy="405.0" r="6" fill="#9ca3af" stroke="white"><title>D4c-1 | Daryl Turner (PPA president) | Summer 2020 (unverified) | Response times suffer while bureau covers protests; find primary source</title></circle>
+<circle cx="1110.0" cy="221.0" r="6" fill="#9ca3af" stroke="white"><title>E1-1 | Councilor Eric Zimmerman | 2026-12-15 | Day balances call volume, priority levels, and resources</title></circle>
+<circle cx="1110.0" cy="313.0" r="6" fill="#9ca3af" stroke="white"><title>E1-2 | Councilor Eric Zimmerman | 2026-12-15 | Effective de-escalation takes time</title></circle>
+<circle cx="1119.0" cy="83.0" r="6" fill="#2563eb" stroke="white"><title>E1-3 | Councilor Eric Zimmerman | 2026-12-15 | Additional staffing is needed</title></circle>
+<circle cx="405.0" cy="221.0" r="6" fill="#9ca3af" stroke="white"><title>E2-1 | Mayor Ted Wheeler | 2020-12-17 | Priority calls taking too long to receive a response</title></circle>
+<circle cx="414.0" cy="221.0" r="6" fill="#9333ea" stroke="white"><title>E2-2 | Mayor Ted Wheeler | 2020-12-17 | Requested data on 911 calls that never receive a police response</title></circle>
+<circle cx="983.5" cy="267.0" r="6" fill="#16a34a" stroke="white"><title>E3-1 | Mayor Keith Wilson | 2025-03-07 | Expanded Portland Street Response to respond to more emergency calls</title></circle>
+<circle cx="1101.0" cy="175.0" r="6" fill="#ea580c" stroke="white"><title>E4-1 | Mayor Keith Wilson | 2026-07 (approx) | Claims response times fell five minutes after focusing on people sleeping outside; policy focus shift cited</title></circle>
+<circle cx="278.5" cy="221.0" r="6" fill="#9ca3af" stroke="white"><title>F1-1 | WWeek analysis (secondary) | 2019-02-06 | Dispatchers almost always send police unless caller requests medical treatment</title></circle>
+<circle cx="278.5" cy="175.0" r="6" fill="#9ca3af" stroke="white"><title>F1-2 | WWeek analysis (secondary) | 2019-02-06 | Disorder calls, including welfare checks, about half of police-dispatched calls by one bureau count</title></circle>
+<circle cx="1101.0" cy="267.0" r="6" fill="#16a34a" stroke="white"><title>F2-1 | Caroline Pope (PSR) | 2026-07 (approx) | PSR set up partly to divert non-criminal, non-violent calls</title></circle>
+<circle cx="1110.0" cy="267.0" r="6" fill="#16a34a" stroke="white"><title>F2-2 | City report (police staff recruitment) | 2026-06-15 | Diversion of call types is the largest potential workload reduction; April 2026 recommendations shift about 14,000 welfare checks to PSR</title></circle>
+<circle cx="983.5" cy="175.0" r="6" fill="#dc2626" stroke="white"><title>F2-3 | BOEC and PPB call-type restructuring | 2025-03-25 | Some call types, such as certain welfare checks, may be rerouted or redefined</title></circle>
+<circle cx="1119.0" cy="267.0" r="6" fill="#16a34a" stroke="white"><title>F2-4 | Harvard Kennedy School Performance Lab (via KATU) | 2026 (approx spring) | Cities divert low-risk 911 calls to community response teams</title></circle>
+<circle cx="757.5" cy="221.0" r="6" fill="#dc2626" stroke="white"><title>F3-1 | PPB Directive 0612.00 summary | 2023-09-26 (per filename) | Clear low-priority calls when feasible to respond to pending priority 1 and 2 calls</title></circle>
+<circle cx="766.5" cy="221.0" r="6" fill="#9ca3af" stroke="white"><title>F3-2 | PPB Directive 0612.00 summary | 2023-09-26 (per filename) | Supervisors notify BOEC when a modified response (priority calls only) is needed</title></circle>
+<circle cx="748.5" cy="221.0" r="6" fill="#9ca3af" stroke="white"><title>F3-3 | PPB Radio Use Directive 0612.00 | 2023-02-15 (first universal review) | Priority 3 self-dispatch within 30 minutes; priority 4 within one hour</title></circle>
+<circle cx="531.5" cy="221.0" r="6" fill="#9ca3af" stroke="white"><title>F4-1 | Oregonian dispatch records | 2021-01 (approx) | At least 38 calls closed without response or caller contact</title></circle>
+<circle cx="405.0" cy="405.0" r="6" fill="#0891b2" stroke="white"><title>F5-1 | PPB announcement | 2020-03 (approx) | Reduced in-person response during coronavirus; online reports for non-life-safety matters</title></circle>
+<circle cx="1110.0" cy="451.0" r="6" fill="#9ca3af" stroke="white"><title>F6-1 | Decker analysis (WWeek) | 2026-06-23 | Geography a likely factor in outer areas; variation driven by systemwide constraints</title></circle>
+<circle cx="396.0" cy="129.0" r="6" fill="#2563eb" stroke="white"><title>F8-1 | Anonymous BOEC employee (Mercury) | 2020-12-17 | Alleged lack of response may be retaliation for city budget cuts; treat as unverified</title></circle>
+<text x="1150" y="44" fill="#374151">Undated</text>
+<circle cx="1150" cy="497.0" r="6" fill="#9ca3af" stroke="white"><title>A7-1 | Chief Bob Day | Unknown</title></circle>
+<circle cx="1164" cy="83.0" r="6" fill="#2563eb" stroke="white"><title>B7-1 | Aaron Schmautz (PPA) | Unknown (June 11 meeting)</title></circle>
+<circle cx="1150" cy="83.0" r="6" fill="#2563eb" stroke="white"><title>C2h-1 | Chief Chuck Lovell | Unknown</title></circle>
+<circle cx="1164" cy="221.0" r="6" fill="#9ca3af" stroke="white"><title>D1e-1 | PPB (911 priorities page) | Undated (current page)</title></circle>
+<circle cx="1150" cy="175.0" r="6" fill="#9ca3af" stroke="white"><title>D1e-2 | PPB (911 priorities page) | Undated (current page)</title></circle>
+<circle cx="1164" cy="451.0" r="6" fill="#9ca3af" stroke="white"><title>D1e-3 | PPB (911 priorities page) | Undated (current page)</title></circle>
+<circle cx="1150" cy="175.0" r="6" fill="#9ca3af" stroke="white"><title>D1f-1 | PPB (typical day page) | Undated (current page)</title></circle>
+<circle cx="1164" cy="83.0" r="6" fill="#2563eb" stroke="white"><title>D2e-1 | PPB spokesperson | Unknown</title></circle>
+<circle cx="1150" cy="175.0" r="6" fill="#9ca3af" stroke="white"><title>F3-4 | BOEC call-type list (Policy 7.100) | Undated</title></circle>
+<circle cx="1164" cy="359.0" r="6" fill="#0891b2" stroke="white"><title>F5-2 | PPB (911 priorities page) | Undated (current page)</title></circle>
+<text x="20" y="542" font-weight="bold">Proposed remedy (dot colour)</text>
+<circle cx="26" cy="554" r="6" fill="#9ca3af"/><text x="38" y="558">None stated</text>
+<circle cx="296" cy="554" r="6" fill="#2563eb"/><text x="308" y="558">Hire or fill staff</text>
+<circle cx="566" cy="554" r="6" fill="#16a34a"/><text x="578" y="558">Divert call types</text>
+<circle cx="836" cy="554" r="6" fill="#ea580c"/><text x="848" y="558">Change deployment or focus</text>
+<circle cx="26" cy="576" r="6" fill="#9333ea"/><text x="38" y="580">Improve communication, data, or technology</text>
+<circle cx="296" cy="576" r="6" fill="#dc2626"/><text x="308" y="580">Change dispatch or triage rules</text>
+<circle cx="566" cy="576" r="6" fill="#0891b2"/><text x="578" y="580">Expand online reporting</text>
+</svg>
